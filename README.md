@@ -4,12 +4,12 @@
 
 **A human-curated map of the web — fifteen directories, one tab each.**
 
-[![Live site](https://img.shields.io/badge/live-site-2ea44f?logo=githubpages&logoColor=white)](https://adineo-cmd.github.io/HumanWeb/)
+[![Live site](https://img.shields.io/badge/live-site-2ea44f?logo=githubpages&logoColor=white)](https://zenithal-409.github.io/HumanWeb/)
 ![Astro](https://img.shields.io/badge/Astro-BC52EE?logo=astro&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?logo=nodedotjs&logoColor=white) ![Static site](https://img.shields.io/badge/static-site-2ea44f) ![GitHub Actions](https://img.shields.io/badge/Actions-2088FF?logo=githubactions&logoColor=white)
 
-[![Stars](https://img.shields.io/github/stars/adineo-cmd/HumanWeb?style=flat&logo=github&label=stars)](https://github.com/adineo-cmd/HumanWeb/stargazers) [![Last commit](https://img.shields.io/github/last-commit/adineo-cmd/HumanWeb?style=flat)](https://github.com/adineo-cmd/HumanWeb/commits)
+[![Stars](https://img.shields.io/github/stars/zenithal-409/HumanWeb?style=flat&logo=github&label=stars)](https://github.com/zenithal-409/HumanWeb/stargazers) [![Last commit](https://img.shields.io/github/last-commit/zenithal-409/HumanWeb?style=flat)](https://github.com/zenithal-409/HumanWeb/commits)
 
-[Live site](https://adineo-cmd.github.io/HumanWeb/) · [Quick start](#quick-start) · [How it works](#how-it-works) · [Features](#features)
+[Live site](https://zenithal-409.github.io/HumanWeb/) · [Quick start](#quick-start) · [How it works](#how-it-works) · [Features](#features)
 
 </div>
 
@@ -146,4 +146,4 @@ fetched copies live in `sources_raw/` for provenance.
 Issues and pull requests are welcome. For anything larger than a typo or a
 small fix, open an issue first so the approach can be agreed before the work.
 
-- Bugs and ideas: [issues](https://github.com/adineo-cmd/HumanWeb/issues)
+- Bugs and ideas: [issues](https://github.com/zenithal-409/HumanWeb/issues)
