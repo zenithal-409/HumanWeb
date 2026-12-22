@@ -61,7 +61,7 @@ def is_adult(link):
             return True
     return False
 
-UA = {"User-Agent": "HumanWeb/1.0 (open directory; github.com/adineo-cmd)"}
+UA = {"User-Agent": "HumanWeb/1.0 (open directory; github.com/zenithal-409)"}
 
 
 def fetch_bytes(url, tries=3):

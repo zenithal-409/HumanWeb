@@ -1,12 +1,12 @@
 /* ==========================================================================
    HumanWeb — "the card catalog of the web"
-   Each source is a drawer; every drawer has its own ink. Quiet paper
-   surfaces, folder tabs, one hue grading the page at a time.
+   Each source is a drawer. Quiet paper surfaces, folder tabs,
+   one neutral ink for the whole catalogue.
    ========================================================================== */
 
-/* ---- source hues (one per drawer, keyed by body[data-src]) ---- */
+/* ---- source markers (kept for the per-drawer body key) ---- */
 :root {
-  --src-h: 150; /* Curlie — pine green is the house ink */
+  --src-h: 0; /* unused: the catalogue is monochrome */
 }
 :root[data-src="fmhy"]         { --src-h: 335; } /* magenta   */
 :root[data-src="awesome"]      { --src-h: 292; } /* violet    */
@@ -23,22 +23,22 @@
 :root[data-src="commoncrawl"]  { --src-h: 355; } /* crimson — the raw crawl */
 /* ---- tokens: map room at night (default) ---- */
 :root {
-  --bg: #121a1d;            /* deep blue-green ink */
-  --bg2: #0e1517;           /* recessed wells */
-  --sheet: #19221f;         /* the drawer front */
-  --sheet2: #1f2926;        /* raised bits on the sheet */
-  --line: #2b3833;          /* hairlines */
-  --line-soft: #232e2a;
-  --text: #e9e7dc;          /* warm paper white */
-  --muted: #9aa79e;
+  --bg: #191919;            /* deep blue-green ink */
+  --bg2: #141414;           /* recessed wells */
+  --sheet: #202020;         /* the drawer front */
+  --sheet2: #272727;        /* raised bits on the sheet */
+  --line: #353535;          /* hairlines */
+  --line-soft: #2c2c2c;
+  --text: #e7e7e7;          /* warm paper white */
+  --muted: #a4a4a4;
 
-  --src: oklch(74% 0.115 var(--src-h));
-  --src-soft: oklch(34% 0.05 var(--src-h));   /* hover wash on dark */
-  --src-tint: oklch(27% 0.045 var(--src-h));  /* quiet wash */
-  --on-src: #10171a;                          /* text on src-colored chips */
+  --src: oklch(74% 0 0);
+  --src-soft: oklch(34% 0 0);   /* hover wash on dark */
+  --src-tint: oklch(27% 0 0);  /* quiet wash */
+  --on-src: #161616;                          /* text on src-colored chips */
 
   --shadow: 0 14px 34px -22px rgba(0, 0, 0, 0.8);
-  --dot: rgba(233, 231, 220, 0.05);
+  --dot: rgba(231, 231, 231, 0.05);
 
   --display: "Bricolage Grotesque Variable", "Bricolage Grotesque", system-ui, sans-serif;
   --body: "Atkinson Hyperlegible", system-ui, -apple-system, "Segoe UI", sans-serif;
@@ -48,22 +48,22 @@
 
 /* ---- tokens: reading room (light) ---- */
 [data-theme="light"] {
-  --bg: #edefe7;            /* pale sage paper */
-  --bg2: #e4e7dd;
-  --sheet: #fbfaf4;         /* catalog card */
-  --sheet2: #f3f2ea;
-  --line: #d7dbcc;
-  --line-soft: #e3e6da;
-  --text: #242b25;
-  --muted: #64706a;
+  --bg: #eeeeee;            /* pale sage paper */
+  --bg2: #e6e6e6;
+  --sheet: #fafafa;         /* catalog card */
+  --sheet2: #f2f2f2;
+  --line: #d9d9d9;
+  --line-soft: #e5e5e5;
+  --text: #292929;
+  --muted: #6d6d6d;
 
-  --src: oklch(47% 0.115 var(--src-h));
-  --src-soft: oklch(91% 0.045 var(--src-h));
-  --src-tint: oklch(94% 0.03 var(--src-h));
-  --on-src: #fbfaf4;
+  --src: oklch(47% 0 0);
+  --src-soft: oklch(91% 0 0);
+  --src-tint: oklch(94% 0 0);
+  --on-src: #fafafa;
 
-  --shadow: 0 16px 30px -24px rgba(36, 43, 37, 0.5);
-  --dot: rgba(36, 43, 37, 0.075);
+  --shadow: 0 16px 30px -24px rgba(41, 41, 41, 0.5);
+  --dot: rgba(41, 41, 41, 0.075);
 
   color-scheme: light;
 }
@@ -258,8 +258,8 @@ main {
 .panel-head .stats b { color: var(--text); font-weight: 700; }
 
 .status { color: var(--muted); font-size: 13px; min-height: 18px; margin: 8px 0; }
-.status.err { color: #e0655e; }
-[data-theme="light"] .status.err { color: #b3352e; }
+.status.err { color: #8b8b8b; }
+[data-theme="light"] .status.err { color: #626262; }
 .status .retry {
   margin-left: 8px;
   padding: 3px 12px;
