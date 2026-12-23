@@ -48,22 +48,22 @@
 
 /* ---- tokens: reading room (light) ---- */
 [data-theme="light"] {
-  --bg: #eeeeee;            /* pale sage paper */
-  --bg2: #e6e6e6;
-  --sheet: #fafafa;         /* catalog card */
-  --sheet2: #f2f2f2;
-  --line: #d9d9d9;
-  --line-soft: #e5e5e5;
-  --text: #292929;
-  --muted: #6d6d6d;
+  --bg: #f2ebde;            /* warm reading-room paper */
+  --bg2: #ece4d5;
+  --sheet: #fbf7ee;         /* catalog card */
+  --sheet2: #f4ecdf;
+  --line: #d8cdbb;
+  --line-soft: #e6dccb;
+  --text: #262019;
+  --muted: #6e6454;
 
   --src: oklch(47% 0 0);
   --src-soft: oklch(91% 0 0);
   --src-tint: oklch(94% 0 0);
   --on-src: #fafafa;
 
-  --shadow: 0 16px 30px -24px rgba(41, 41, 41, 0.5);
-  --dot: rgba(41, 41, 41, 0.075);
+  --shadow: 0 16px 30px -24px rgba(38, 32, 25, 0.45);
+  --dot: rgba(38, 32, 25, 0.075);
 
   color-scheme: light;
 }
